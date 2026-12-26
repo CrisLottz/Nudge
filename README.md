@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/brand/nudge_logo_512.png" alt="The Nudge logo: a smiling little striped friend that has just been gently pushed" width="140">
+</p>
+
 <h1 align="center">Nudge</h1>
 
 <p align="center">
