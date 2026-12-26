@@ -1,4 +1,30 @@
-# 🧠 Nudge: The Conscious Productivity Tracker
+<h1 align="center">Nudge</h1>
+
+<p align="center">
+  <b>A conscious productivity tracker for the desktop.</b><br>
+  It measures your real focus, not just the clock: you say when you get distracted and why.<br>
+  It never guesses and never watches you.
+</p>
+
+<p align="center">
+  <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/github/license/CrisLottz/Nudge?label=license&style=flat-square&color=8C1D33"></a>
+  <img alt="status: in design" src="https://img.shields.io/badge/status-in%20design-8C1D33?style=flat-square">
+</p>
+
+<p align="center">
+  <a href="https://tauri.app"><img alt="Tauri 2" src="https://img.shields.io/badge/Tauri%202-2A2E35?style=for-the-badge&logo=tauri&logoColor=ECE7DC"></a>
+  <a href="https://www.rust-lang.org"><img alt="Rust" src="https://img.shields.io/badge/Rust-2A2E35?style=for-the-badge&logo=rust&logoColor=ECE7DC"></a>
+  <a href="https://react.dev"><img alt="React" src="https://img.shields.io/badge/React-2A2E35?style=for-the-badge&logo=react&logoColor=ECE7DC"></a>
+  <a href="https://www.typescriptlang.org"><img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-2A2E35?style=for-the-badge&logo=typescript&logoColor=ECE7DC"></a>
+  <a href="https://www.sqlite.org"><img alt="SQLite" src="https://img.shields.io/badge/SQLite-2A2E35?style=for-the-badge&logo=sqlite&logoColor=ECE7DC"></a>
+</p>
+
+<p align="center">
+  <a href="#-the-problem">The problem</a> ·
+  <a href="#-features">Features</a> ·
+  <a href="#-design-decisions">Design decisions</a> ·
+  <a href="#️-roadmap">Roadmap</a>
+</p>
 
 **Nudge** is a tiny, always-on-top desktop app that measures your **real focus**, not just elapsed time. You tell it when you get distracted and why. It never guesses and never watches you.
 
