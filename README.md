@@ -123,9 +123,9 @@ Nudge is the opposite of employee-monitoring software. It takes no screenshots, 
 <table>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://github.com/CrisLottz/wayfinder"><img src="https://raw.githubusercontent.com/CrisLottz/wayfinder/main/docs/brand/wayfinder_social_preview.jpg" alt="Wayfinder"></a><br>
-      <a href="https://github.com/CrisLottz/wayfinder"><b>Wayfinder</b></a><br>
-      A local voice agent for Windows: ask it where something is and it shows you.
+      <a href="https://github.com/CrisLottz/homo-discens"><img src="https://raw.githubusercontent.com/CrisLottz/homo-discens/main/docs/brand/homo-discens_social_preview.jpg" alt="Homo Discens"></a><br>
+      <a href="https://github.com/CrisLottz/homo-discens"><b>Homo Discens</b></a><br>
+      Answer about twenty questions and see everything you know grow out of a human body.
     </td>
     <td width="33%" valign="top">
       <a href="https://github.com/CrisLottz/herdr-tasks"><img src="https://raw.githubusercontent.com/CrisLottz/herdr-tasks/main/docs/brand/herdr-tasks_social_preview.jpg" alt="herdr-tasks"></a><br>
