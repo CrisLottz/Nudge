@@ -27,7 +27,8 @@
   <a href="#-the-problem">The problem</a> ·
   <a href="#-features">Features</a> ·
   <a href="#-design-decisions">Design decisions</a> ·
-  <a href="#️-roadmap">Roadmap</a>
+  <a href="#️-roadmap">Roadmap</a> ·
+  <a href="CHANGELOG.md">Changelog</a>
 </p>
 
 **Nudge** is a tiny, always-on-top desktop app that measures your **real focus**, not just elapsed time. You tell it when you get distracted and why. It never guesses and never watches you.
